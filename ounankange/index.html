@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧男看个够_欧美男性图鉴与颜值榜单_欧男看个够精选栏目</title>
+<meta name="description" content="欧男看个够专注欧美男性颜值图鉴、影视人物解析与穿搭风格榜单，提供欧男看个够精选专题、人物档案与月度推荐。">
+<meta name="keywords" content="欧男看个够,欧美男性,颜值榜单,人物图鉴,穿搭风格">
+<meta name="author" content="欧男看个够编辑部">
+<meta property="og:title" content="欧男看个够_欧美男性图鉴与颜值榜单">
+<meta property="og:description" content="欧男看个够精选欧美男性人物档案、影像解析与风格榜单，内容持续更新。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#14415f;
+  --brand-light:#3d8cc0;
+  --accent:#d9822b;
+  --accent-soft:#f6e3cd;
+  --ink:#1b2733;
+  --ink-2:#4c5b6a;
+  --line:#dde5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 2px 10px rgba(27,39,51,.06);
+  --shadow-lg:0 12px 32px rgba(27,39,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-light);outline-offset:2px}
+ul{list-style:none;margin:0;padding:0}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.42rem .7rem;font-size:.95rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:8px;font-size:.95rem;
+  color:var(--ink-2);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(20,65,95,.92) 0%,rgba(31,95,139,.86) 55%,rgba(61,140,192,.78) 100%),
+    url("https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;margin:.4rem 0 .9rem;letter-spacing:.01em}
+.hero p{font-size:clamp(.98rem,1.6vw,1.09rem);color:#e6f0f7;margin:0 0 1.3rem;max-width:36em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .8rem;border-radius:999px;color:#f3f9fd;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1b1206}
+.btn-primary:hover,.btn-primary:focus{background:#eba04f;color:#1b1206;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,130,43,.36)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin-top:1.6rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:1.3rem;color:#fff;line-height:1.3}
+.stat span{font-size:.78rem;color:#d5e5f0}
+.hero-card{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.82rem;color:#dbeaf4;margin-top:.6rem}
+
+/* Section base */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand-dark);letter-spacing:.01em}
+.section-head p{margin:0;color:var(--ink-2)}
+.section-head .kicker{
+  font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;
+  display:block;margin-bottom:.35rem;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Filter + grid */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.3rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;
+  font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:min(240px,60vw);padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;color:var(--ink);background:#fff;
+}
+.hint{font-size:.85rem;color:var(--ink-2);min-height:1.3em}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c3d7e6}
+.card-media{position:relative;overflow:hidden;background:#e8eef3}
+.card-media img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.badge{
+  display:inline-block;font-size:.73rem;font-weight:700;letter-spacing:.04em;
+  background:var(--accent-soft);color:#8a4d0d;padding:.13rem .55rem;border-radius:6px;
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--ink-2)}
+.card-actions{display:flex;gap:.4rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .68rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:all .16s ease;
+  display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f0f6fb}
+.mini-btn.liked{background:#eef7f0;border-color:#8cc29b;color:#2b6b40;font-weight:600}
+.mini-btn.saved{background:#fdf3e4;border-color:#e3b273;color:#8a4d0d;font-weight:600}
+.mini-btn.copied{background:#eef3fb;border-color:#9cb6e3;color:#20477f;font-weight:600}
+
+/* Columns */
+.two-col{display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:start}
+.feature-list{display:grid;gap:1rem}
+.feature-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.feature-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover}
+.feature-item h3{margin:.1rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.feature-item p{margin:0 0 .45rem;font-size:.88rem;color:var(--ink-2)}
+.rank-list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.rank-list h3{margin:.1rem 0 .7rem;font-size:1.02rem;color:var(--brand-dark)}
+.rank-list li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.55rem 0;border-bottom:1px dashed var(--line);
+  font-size:.9rem;color:var(--ink-2);
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-num{
+  flex:0 0 auto;width:24px;height:24px;border-radius:7px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+.rank-list li:nth-child(1) .rank-num{background:var(--accent);color:#2a1a05}
+.rank-list li:nth-child(2) .rank-num{background:#b06a4a}
+.rank-list li:nth-child(3) .rank-num{background:#7c8fa1}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:60em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7fafc}
+.faq-q .chev{transition:transform .22s ease;color:var(--accent);font-size:1.05rem}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Footer */
+.site-footer{background:#122b3d;color:#c8d7e2;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(2,1fr);gap:1.6rem;margin-bottom:1.4rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+.site-footer a{color:#c8d7e2}
+.site-footer a:hover{color:#fff}
+.site-footer li{padding:.2rem 0}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;font-size:.82rem;color:#9fb3c2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:#122b3d;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.88rem;
+  z-index:300;transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,43,61,.55);display:none;place-items:center;z-index:250;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;box-shadow:var(--shadow-lg);
+}
+.modal-panel h3{margin:.1rem 0 .6rem;color:var(--brand-dark);font-size:1.12rem}
+.modal-panel p,.modal-panel li{font-size:.9rem;color:var(--ink-2)}
+.modal-close{
+  margin-top:1rem;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink);
+}
+.modal-close:hover{background:#f2f6f9}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow-lg);z-index:180;
+}
+.to-top.show{display:grid;place-items:center}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw .9rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem}
+  .main-nav a{padding:.62rem .8rem}
+  .header-inner{position:relative}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .feature-item{grid-template-columns:1fr}
+  .feature-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">欧男</span>
+      <span>欧男看个够</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery" class="active">人物图鉴</a></li>
+        <li><a href="#features">深度解析</a></li>
+        <li><a href="#rank">月度榜单</a></li>
+        <li><a href="#style">风格穿搭</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系编辑部</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">欧美男性 · 人物图鉴</span>
+      <h1>欧男看个够：把欧美男性的颜值、气质与风格一次看全</h1>
+      <p>从大银幕硬汉到时尚街拍达人，欧男看个够用可核对的影像资料、人物档案与风格拆解，帮你快速理解欧美男性形象背后的文化脉络。每期更新十余组图鉴卡片，涵盖影视、音乐、体育与时尚四大方向。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#gallery">进入人物图鉴</a>
+        <a class="btn btn-ghost" href="#rank">查看月度榜单</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>260+</b><span>已收录人物档案</span></div>
+        <div class="stat"><b>48期</b><span>欧男看个够专题</span></div>
+        <div class="stat"><b>每周三</b><span>固定更新节奏</span></div>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=70" alt="欧美男性侧脸肖像，用于欧男看个够人物图鉴封面展示" loading="lazy" width="900" height="675">
+      <figcaption>图鉴封面：欧男看个够以自然光肖像呈现人物真实气质</figcaption>
+    </figure>
+  </div>
+</section>
+
+<main id="main">
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GALLERY</span>
+        <h2>欧男看个够人物图鉴库</h2>
+        <p>这一区保留最完整的欧男看个够图鉴条目。你可以用标签快速筛选影视型、模特型、运动型与音乐型人物，也可以直接搜索姓名关键词。每张卡片都标注了代表作品与风格特征，方便横向比较。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="人物类型筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="影视">影视型</button>
+          <button class="tag-btn" data-tag="模特">模特型</button>
+          <button class="tag-btn" data-tag="运动">运动型</button>
+          <button class="tag-btn" data-tag="音乐">音乐型</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索人物或作品关键词" aria-label="搜索欧男看个够图鉴条目">
+        </div>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="影视" data-name="奥斯卡欧洲银幕 | 硬朗轮廓">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="欧美男演员硬朗轮廓特写，欧男看个够影视型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">影视型</span>
+            <h3>银幕硬汉｜这类轮廓为什么耐看</h3>
+            <p>方下颌、高眉骨与深眼窝构成的经典比例，在镜头下能撑住中近景。欧男看个够把它归类为“耐看型”，特点是越看越稳，不靠第一眼的冲击力。</p>
+            <div class="card-meta">
+              <span>拍摄光影 · 侧逆光</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="128">♥ 128</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="模特" data-name="伦敦街拍 | 极简风">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=70" alt="伦敦街头欧美男性极简穿搭街拍，欧男看个够模特型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">模特型</span>
+            <h3>极简街拍｜三件单品撑起全身</h3>
+            <p>白衬衫、深色直筒裤与低帮皮鞋，是欧男看个够街拍栏目里复现率最高的组合。版型决定质感，配色不超过三色更容易显干净。</p>
+            <div class="card-meta">
+              <span>场景 · 城市街头</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="94">♥ 94</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-name="球场体能 | 阳光运动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=800&q=70" alt="欧美男性运动场景阳光照，欧男看个够运动型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">运动型</span>
+            <h3>体能型气质｜肩线与体态的加分项</h3>
+            <p>运动型人物最突出的不是肌肉量，而是肩颈舒展与体态稳定。欧男看个够建议观察站姿重心，稳定的体态比任何修图都更耐看。</p>
+            <div class="card-meta">
+              <span>场景 · 训练场</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="76">♥ 76</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-name="舞台灯光 | 摇滚现场">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=70" alt="欧美男性音乐人舞台灯光侧影，欧男看个够音乐型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">音乐型</span>
+            <h3>现场音乐会｜表情与灯光的配合</h3>
+            <p>音乐人镜头感通常来自舞台训练：弱光下依靠眼神聚焦，情绪表达直接。欧男看个够在音乐型条目中会单独标注舞台风格与常见发型。</p>
+            <div class="card-meta">
+              <span>场景 · 剧院与现场</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="88">♥ 88</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影视" data-name="西装 | 绅士礼仪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="欧美男性深色西装正装照，欧男看个够影视型绅士气质图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">影视型</span>
+            <h3>正装气质｜肩线与领口的分寸感</h3>
+            <p>西装的肩线是否贴合，直接决定整体轮廓。欧男看个够整理出一条经验：翻领宽度与脸宽接近时最协调，领带选低饱和色更稳定。</p>
+            <div class="card-meta">
+              <span>场景 · 正式场合</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="112">♥ 112</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="模特" data-name="北欧 | 冷色调">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=800&q=70" alt="北欧风欧美男性冷色调肖像，欧男看个够模特型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">模特型</span>
+            <h3>冷调北欧｜浅发色与低对比配色</h3>
+            <p>浅发色、灰绿色眼睛与冷白肤色形成低对比画面，适合针织与羊毛材质。欧男看个够建议这类人物减少高饱和色，避免抢掉肤色的柔和过渡。</p>
+            <div class="card-meta">
+              <span>场景 · 室外自然光</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="69">♥ 69</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="运动" data-name="极限运动 | 户外">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=800&q=70" alt="欧美男性户外极限运动侧影，欧男看个够运动型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">运动型</span>
+            <h3>户外影像｜风感与松弛感</h3>
+            <p>户外运动照的优势是真实：头发被风吹乱、皮肤有日晒色，这些细节反而加强可信度。欧男看个够把这种状态称为“松弛感”，是近期高频关键词之一。</p>
+            <div class="card-meta">
+              <span>场景 · 山地户外</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="53">♥ 53</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="音乐" data-name="复古 | 长发">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=800&q=70" alt="欧美男性复古长发造型肖像，欧男看个够音乐型图鉴" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">音乐型</span>
+            <h3>复古长发｜发型与脸型的平衡</h3>
+            <p>中长发需要发量支撑，同时露出额头才能避免沉闷。欧男看个够在图鉴中会用“发际线—颧骨—下颌”三点来评估发型适配度。</p>
+            <div class="card-meta">
+              <span>场景 · 室内影棚</span>
+              <div class="card-actions">
+                <button class="mini-btn like" data-count="81">♥ 81</button>
+                <button class="mini-btn save">☆ 收藏</button>
+                <button class="mini-btn share">↗ 分享</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">INSIGHT</span>
+        <h2>深度解析：欧男看个够如何判断“耐看”</h2>
+        <p>图鉴只是入口，真正让人愿意反复翻看的是方法。我们拆出三个可复用的观察维度：骨相比例、光影条件与整体气质。以下内容基于已公开的影像资料与从业者访谈整理。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="feature-list">
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=600&q=70" alt="欧美男性骨相比例侧光肖像，欧男看个够深度解析配图" loading="lazy" width="600" height="450">
+            <div>
+              <span class="badge">维度一</span>
+              <h3>骨相比例：先看轮廓再看五官</h3>
+              <p>欧男看个够在整理人物档案时会先标注脸型与下颌线走向，再看五官分布。轮廓稳定的脸型在中景镜头下更耐看，而五官的精致度更多影响近景观感。把这两者分开评价，可以避免用同一把尺子衡量不同类型的人物，也让横向比较更有依据。</p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=600&q=70" alt="欧美男性自然光环境肖像，欧男看个够光影解析配图" loading="lazy" width="600" height="450">
+            <div>
+              <span class="badge">维度二</span>
+              <h3>光影条件：同一个人可以有多种面貌</h3>
+              <p>侧逆光能强化鼻梁与眉骨，正面柔光会削弱阴影、突出肤色，而顶部直射光容易放大面部起伏。欧男看个够在图鉴条目中会标注拍摄光位，正是为了让读者理解：同一人物在不同光线下的差异，并非形象不统一，而是光线在参与叙事。</p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=600&q=70" alt="欧美男性全身气质穿搭照，欧男看个够气质解析配图" loading="lazy" width="600" height="450">
+            <div>
+              <span class="badge">维度三</span>
+              <h3>整体气质：动作、语言与镜头感</h3>
+              <p>气质往往由细节堆叠而成：说话时的视线落点、行走时的步幅、面对镜头时肩膀的松弛程度。欧男看个够在访谈中反复听到同一个说法——好的抓拍会留下“正在发生”的感觉。这也是我们把影像资料与人物档案并置的原因，单看照片容易丢失语境。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="rank-list">
+          <h3>编辑部本月观察笔记</h3>
+          <ul>
+            <li><span class="rank-num">1</span><span>浅色系针织在秋冬图鉴中出现频率明显上升，灰蓝与燕麦色最稳定。</span></li>
+            <li><span class="rank-num">2</span><span>短发与中长发的讨论度接近，读者更关心如何判断自身发量与脸型。</span></li>
+            <li><span class="rank-num">3</span><span>影视型条目的收藏率最高，运动型条目的分享率最高，两类内容各有优势。</span></li>
+            <li><span class="rank-num">4</span><span>约六成读者会先按标签筛选，再看正文，因此我们在卡片上保留了风格关键词。</span></li>
+            <li><span class="rank-num">5</span><span>人物档案更新以季度为周期，旧条目会补充新作品与新的造型记录。</span></li>
+            <li><span class="rank-num">6</span><span>读者留言集中在“如何挑选适合自己的一张参考照”，我们计划单独出一期专题。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">RANKING</span>
+        <h2>月度榜单：欧男看个够十二月精选</h2>
+        <p>榜单依据收藏量、分享量与编辑部复评三方数据综合得出，每月初更新。十二月榜单偏向秋冬质感，整体色调较往年更沉稳，针织与大衣的占比提高。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70" alt="欧男看个够十二月榜单封面人物，欧美男性秋冬质感肖像" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">TOP 1</span>
+            <h3>秋冬质感派：低饱和配色最稳</h3>
+            <p>本月收藏榜首位由秋冬质感派拿下，特点是外套轮廓利落、内搭颜色克制。读者反馈集中在“好上手”，说明实用型内容仍有很大需求。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=70" alt="欧男看个够榜单第二名人物的自然光肖像" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">TOP 2</span>
+            <h3>自然光派：真实肤色的说服力</h3>
+            <p>自然光拍摄的条目分享量突出，说明读者更愿意传播“看起来真实”的影像。编辑部在复评时也把自然光的比例列为加分项。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="欧男看个够榜单第三名人物侧脸轮廓特写" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">TOP 3</span>
+            <h3>轮廓派：侧脸是辨认度的关键</h3>
+            <p>侧脸轮廓清晰的条目在搜索端表现更好，读者常以“侧脸”“轮廓”作为检索词。这也提醒我们，图鉴封面应尽量保留有辨识度的角度。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="style" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">STYLE</span>
+        <h2>风格穿搭：从图鉴到日常的落地方法</h2>
+        <p>欧男看个够的风格栏目不做遥不可及的示范，而是把影像里可复制的部分提出来。以下四条建议来自读者的高频疑问，覆盖通勤、休闲、聚会与运动四种场景。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=800&q=70" alt="欧美男性通勤简约穿搭示例，欧男看个够风格栏目配图" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">通勤</span>
+            <h3>通勤场景：剪裁优先于品牌</h3>
+            <p>一件合肩的衬衫比大牌标志更能改善观感。建议先确认肩线与袖长，再考虑颜色；深蓝、灰与白三色足以覆盖大部分职场场合。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=70" alt="欧美男性休闲周末穿搭示例，欧男看个够风格栏目配图" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">休闲</span>
+            <h3>休闲场景：材质与版型的放松感</h3>
+            <p>棉质、羊绒混纺与轻弹面料能让整体更自然。版型上一松一紧的搭配比全身宽松更利落，鞋履选择低帮款更容易衔接。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=70" alt="欧美男性聚会正装穿搭示例，欧男看个够风格栏目配图" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">聚会</span>
+            <h3>聚会场景：用一件单品做记忆点</h3>
+            <p>不必全身出彩，一件有细节的单品即可，比如哑光质感的针织外套或金属细框眼镜。记忆点集中，整体反而更显得干净。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=800&q=70" alt="欧美男性运动休闲穿搭示例，欧男看个够风格栏目配图" loading="lazy" width="800" height="550">
+          </div>
+          <div class="card-body">
+            <span class="badge">运动</span>
+            <h3>运动场景：功能性也要兼顾比例</h3>
+            <p>速干面料与轻量外层是基础，但比例同样重要。上衣长度控制在胯部以上，裤装选直筒或微锥形，整体线条会更清晰。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于欧男看个够的常见疑问</h2>
+        <p>以下问题来自读者留言与邮件提问，我们挑选了重复率最高的几条，集中说明内容来源、更新方式与筛选逻辑。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">欧男看个够的人物资料从哪里来？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>人物档案以公开可查的影视作品、时装发布、赛事记录与访谈资料为基础，编辑部会标注信息来源类型。涉及评价类内容时，我们尽量区分事实陈述与主观判断，避免把个人偏好写成结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图鉴的更新频率是怎样的？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规栏目每周三更新，月度榜单在每月初发布，年度专题安排在年末。遇到重要作品上线或大型活动，会临时增加条目，并在首页提示。旧条目会按季度回看，补充新作品与新造型记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一人物会有多条卡片？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>同一个人物在不同场景、光线与造型下呈现的面貌差异较大，按场景拆分更便于检索，也更符合读者“按类型找参考”的使用习惯。卡片之间会保留一致的档案编号，避免重复统计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">标签筛选和搜索功能怎么用？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点击标签可只看对应类型的人物卡片，再输入姓名或作品关键词会叠加过滤条件，二者同时生效。筛选结果会在卡片网格上方提示数量，方便确认是否命中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿或推荐人物吗？<span class="chev" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>欢迎推荐。编辑部会核对公开资料后决定是否收录，收录时通常需要补充作品信息与影像授权说明。涉及未经授权的二创素材，我们不会用于图鉴条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">CONTACT</span>
+        <h2>联系欧男看个够编辑部</h2>
+        <p>无论是内容纠错、人物推荐还是合作咨询，都可以通过下面任意方式联系我们。编辑部在工作日统一处理邮件，一般两个工作日内回复。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">内容纠错</span>
+            <h3>发现资料错误</h3>
+            <p>请在邮件主题注明“纠错”并附上条目编号与可信来源链接，编辑部核对后会尽快更新，并在条目末尾标注修订日期。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy" data-text="欧男看个够编辑部｜纠错通道：editor@ou nan-kange-gou.example">⧉ 复制地址</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">人物推荐</span>
+            <h3>推荐你心中的图鉴人物</h3>
+            <p>推荐时请说明人物从事领域、代表作品与希望收录的类型标签。被采纳的推荐会在当月榜单的备注区致谢。</p>
+            <div class="card-actions">
+              <button class="mini-btn modal-open" data-modal="authorModal">ⓘ 编辑团队介绍</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">合作咨询</span>
+            <h3>品牌与内容合作</h3>
+            <p>我们接受以内容共建为主的合作形式，不参与任何形式的虚假数据交换。合作方案会明确标注内容属性与发布时间。</p>
+            <div class="card-actions">
+              <button class="mini-btn copy" data-text="欧男看个够｜合作通道：partner@ou nan-kange-gou.example">⧉ 复制地址</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>关于欧男看个够</h4>
+        <p>欧男看个够是一个以欧美男性人物图鉴、影像解析与风格观察为核心的内容栏目，持续更新人物档案、月度榜单与穿搭方法。我们相信可靠的信息与克制的审美判断，比夸张的标题更有长期价值。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#gallery">人物图鉴库</a></li>
+          <li><a href="#features">深度解析</a></li>
+          <li><a href="#rank">月度榜单</a></li>
+          <li><a href="#style">风格穿搭</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#contact">联系编辑部</a></li>
+          <li><a href="#top">返回页首</a></li>
+          <li><button class="mini-btn copy" data-text="https://www.example.com/欧男看个够/" style="margin-top:.3rem">⧉ 复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 欧男看个够 · 内容仅供浏览参考</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-panel">
+    <h3 id="authorModalTitle">欧男看个够编辑团队</h3>
+    <p>编辑部由内容编辑、影像资料整理与风格观察三组人员构成，负责图鉴条目的信息核对与版面编排。</p>
+    <ul>
+      <li>内容组：负责人物档案撰写与条目更新。</li>
+      <li>资料组：负责公开影像与作品信息的来源核对。</li>
+      <li>观察组：负责月度榜单复评与风格方法整理。</li>
+    </ul>
+    <p>所有条目均在末尾标注更新日期，欢迎读者通过纠错通道反馈问题。</p>
+    <button class="modal-close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 栏目';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');}, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('filterHint');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.getAttribute('data-tag') === currentTag);
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(kw || currentTag !== 'all'){
+      hint.textContent = '当前筛选结果：共 ' + shown + ' 条图鉴' + (kw ? '（关键词：' + kw + '）' : '');
+    }else{
+      hint.textContent = '';
+    }
+    if(shown === 0){
+      hint.textContent = '未找到匹配的图鉴条目，请更换关键词或标签试试。';
+    }
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        count = count - 1;
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '♥ ' + count;
+      }else{
+        count = count + 1;
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '♥ ' + count;
+        showToast('已为这条图鉴点赞');
+      }
+      likeBtn.setAttribute('data-count', count);
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var on = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('.share');
+    if(shareBtn){
+      var card = shareBtn.closest('.card');
+      var title = card ? (card.querySelector('h3') ? card.querySelector('h3').textContent : '欧男看个够图鉴') : '欧男看个够图鉴';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText('欧男看个够 · ' + title + ' ' + location.href).then(function(){
+          showToast('分享内容已复制到剪贴板');
+        }).catch(function(){
+          showToast('分享提示：' + title);
+        });
+      }else{
+        showToast('分享提示：' + title);
+      }
+      shareBtn.classList.add('copied');
+      setTimeout(function(){shareBtn.classList.remove('copied');}, 1400);
+      return;
+    }
+    var copyBtn = e.target.closest('.copy');
+    if(copyBtn){
+      var txt = copyBtn.getAttribute('data-text') || '';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){
+          showToast('已复制：' + txt.substring(0, 26) + (txt.length > 26 ? '…' : ''));
+        }).catch(function(){ showToast('已复制内容'); });
+      }else{
+        showToast('已复制内容');
+      }
+      copyBtn.classList.add('copied');
+      setTimeout(function(){copyBtn.classList.remove('copied');}, 1400);
+      return;
+    }
+    var modalOpen = e.target.closest('.modal-open');
+    if(modalOpen){
+      var id = modalOpen.getAttribute('data-modal');
+      var m = document.getElementById(id);
+      if(m){ m.classList.add('show'); }
+      return;
+    }
+  });
+
+  /* 弹窗关闭 */
+  var authorModal = document.getElementById('authorModal');
+  document.getElementById('modalClose').addEventListener('click', function(){
+    authorModal.classList.remove('show');
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal){ authorModal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ authorModal.classList.remove('show'); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        var b = i.querySelector('.faq-q');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧男看个够",
+  "alternateName": "欧男看个够人物图鉴",
+  "url": "https://www.example.com/",
+  "description": "欧男看个够专注欧美男性颜值图鉴、影视人物解析与穿搭风格榜单，提供精选专题、人物档案与月度推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "欧男看个够编辑部",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "欧男看个够的人物资料从哪里来？",
+      "acceptedAnswer": {"@type": "Answer", "text": "人物档案以公开可查的影视作品、时装发布、赛事记录与访谈资料为基础，编辑部会标注信息来源类型。"}
+    },
+    {
+      "@type": "Question",
+      "name": "图鉴的更新频率是怎样的？",
+      "acceptedAnswer": {"@type": "Answer", "text": "常规栏目每周三更新，月度榜单在每月初发布，年度专题安排在年末。"}
+    },
+    {
+      "@type": "Question",
+      "name": "标签筛选和搜索功能怎么用？",
+      "acceptedAnswer": {"@type": "Answer", "text": "点击标签可只看对应类型的人物卡片，再输入姓名或作品关键词会叠加过滤条件。"}
+    }
+  ]
+}
+</script>
+</body>
+  </html>
